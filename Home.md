@@ -8,6 +8,8 @@
 
 Keyboard shortcut: `CTRL+M`
 
+![](https://raw.githubusercontent.com/nodiscc/dropbin/master/media-cues.png)
+
 Media cues allow you to playback an audio file by clicking the cue.  
 Right-clicking a Media cue brings up a menu with more cue info/edition/playback options.  
 The `Edit option...` dialog allows you to edit a cue properties:
