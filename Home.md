@@ -25,6 +25,15 @@ The `Edit option...` dialog allows you to edit a cue properties:
  * **Media-cue:** Playback start and stop times inside the audio file, Loop settings.
  * **Triggers:** Set up the cue to play/pause/stop on an event in another cue (Start/stop/pause/end)
 
+### Action cues
+
+#### Volume Control cues
+
+A Volume Control cue allows you to trigger a volume change/fade-in/out on a selected (only one) Media cue.  
+In addition to the common cue options, the Volume Control `Edit options... > Volume Settings` dialog allows you to setup:
+ * One target Media cue
+ * A volume value to reach
+ * A fade time/curve
 
 #### Move/copy cues in the Cart view
 
