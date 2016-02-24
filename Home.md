@@ -25,6 +25,11 @@ The `Edit option...` dialog allows you to edit a cue properties:
  * **Media-cue:** Playback start and stop times inside the audio file, Loop settings.
  * **Triggers:** Set up the cue to play/pause/stop on an event in another cue (Start/stop/pause/end)
 
+The top-left color indicator in each Media cue shows the playback state:
+ * Grey: Stopped
+ * Green: Playing
+ * Orange: Paused
+
 ### Action cues
 
 #### Volume Control cues
