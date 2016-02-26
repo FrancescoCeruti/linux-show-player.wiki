@@ -45,6 +45,7 @@ In addition to the common cue options, the Volume Control `Edit options... > Vol
 You can move cues on the Cart View grid using `CTRL+Drag&Drop`  
 You can copy (duplicate) cues on the Cart View grid using `SHIFT+Drag&Drop`
 
-#### Editing multiple cues
+#### Selecting/Editing multiple cues
 
-You can edit all cues at once using `Edit  > Select All` (`CTRL+A`), then `Edit > Edit selected media` (`CTRL+SHIFT+E`), then change the appropriate options. Changes will be applied to all selected cues.
+You can select all cues at once using `Edit  > Select All` (`CTRL+A`), or select only some cues by right-clicking on them and clicking `Select`.  
+While multiple cues are selected, click `Edit > Edit selected media` (`CTRL+SHIFT+E`), then change the appropriate options. Changes will be applied to all selected cues.
