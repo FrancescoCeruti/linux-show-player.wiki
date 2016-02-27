@@ -47,5 +47,5 @@ You can copy (duplicate) cues on the Cart View grid using `SHIFT+Drag&Drop`
 
 #### Selecting/Editing multiple cues
 
-You can select all cues at once using `Edit  > Select All` (`CTRL+A`), or select only some cues by right-clicking on them and clicking `Select`.  
+You can select all cues at once using `Edit  > Select All` (`CTRL+A`), or toggle selection state of any cue by right-clicking on them and clicking `Select`.  
 While multiple cues are selected, click `Edit > Edit selected media` (`CTRL+SHIFT+E`), then change the appropriate options. Changes will be applied to all selected cues.
