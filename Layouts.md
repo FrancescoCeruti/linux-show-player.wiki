@@ -1,6 +1,4 @@
-**Version:** _0.4dev_
-
-** DRAFT **
+**DRAFT - Version:** _0.4dev_
 
 ### What is a Layout?
 
