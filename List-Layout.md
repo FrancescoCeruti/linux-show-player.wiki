@@ -2,7 +2,7 @@
 
 #### Cues in List Layout
 
-The List Layout, as the name suggest, organize the cues in a (single) list.
+The List Layout, as the name suggest, organize the cues in a (single) list
 
 ![List Layout - Main View](https://ipfs.pics/ipfs/QmPTBBQGcJ56pc4VytKZiZBrqo9LSEkLqZGpS3xr6PiXDp)
 
@@ -25,6 +25,19 @@ All the cues are shown here in a list-like view, the following column are provid
 The running media-cues are shown here, with some controls, stop, pause/restart, seek-slider
 
 #### Layout Commands
+##### Navigate the cues
+To change the current cue, directional keys can be used to go up and down into the list, alternatively `Left-Clicking` the cue will set it as current.
+
+##### Cues Execution
+To execute the current cue, press `Space` or use the `GO` button.
+
+##### Cues Editing
+The setting dialog for a cue can be opened in two ways: `Right-Click > Edit cue` or `Double-Click` the cue.
+Cues can be selected/deselected for multi-editing with `Right-Click > Select` or `CTRL+Space`.
+
+##### Move and Copy Cues
+* `Move`: cues can be moved simply `Drag&Drop`
+* `Copy`: cues can be moved using `CTRL+Drag&Drop`
 
 #### Layout Options
 Through the `Layout` menu in the top-bar, different options are provided:
@@ -33,3 +46,7 @@ Through the `Layout` menu in the top-bar, different options are provided:
 * `Show seek bars`: show/hide seek bars for running media-cues;
 * `Accurate timing`: show/hide tens of seconds for running media-cues;
 * `Auto-change cue`: if disabled the next cue will not be selected automatically.
+
+Their default values can be changed in application settings `File > Preferences` or `CTRL+P`
+
+![List Layout - Settings](https://ipfs.pics/ipfs/QmZ7Hqaoz3DnPsYFBafxZPtuK6wXe1z2ddifwZexk9V6TE)
