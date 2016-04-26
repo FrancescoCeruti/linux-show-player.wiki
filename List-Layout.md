@@ -36,8 +36,8 @@ The setting dialog for a cue can be opened in two ways: `Right-Click > Edit cue`
 Cues can be selected/deselected for multi-editing with `Right-Click > Select` or `CTRL+Space`.
 
 ##### Move and Copy Cues
-* `Move`: cues can be moved simply `Drag&Drop`
-* `Copy`: cues can be moved using `CTRL+Drag&Drop`
+* `Move`: cues can be moved with a simple `Drag&Drop`
+* `Copy`: cues can be copied using `CTRL+Drag&Drop`
 
 #### Layout Options
 Through the `Layout` menu in the top-bar, different options are provided:
