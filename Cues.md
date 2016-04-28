@@ -55,6 +55,12 @@ The following messages are supported:
 * `stop`
 * `continue`
 
+#### Command Cue
+
+This cue allow to execute a shell command, until the command runs the cue is `running` and can be stopped, doing so the command is terminated. When the command fail an error is shown.
+
+To see the output LiSP should be launched from a terminal, by default the command output is discarded (can be enabled in cue options)
+
 ***
 
 _<a name="f1">[1]</a>: Any media file that contains audio can be used (only the audio will be reproduced) [↩](#a1)_
