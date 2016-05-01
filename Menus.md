@@ -1,7 +1,24 @@
 ## File menu
-**TODO**
+
+ * **New session (CTRL+N):** Open a new (empty) session, if the current session is not saved a confirmation dialog is shown.
+ * **Open [CTRL+O]:** Open a saved session, if the current session is not saved a confirmation dialog is shown.
+ * **Save session [CTRL+S]:** Save the current session.
+ * **Save with name [CTRL+SHIFT+S]:** Save the current session in a new files.
+ * **Preferences [CTRL+P]:** Open the application settings dialog.
+ * **Toggle fullscreen [F11]:** Enable/Disable fullscreen mode.
+
 ## Edit menu
-**TODO**
+
+ * **Action cues:** Allow to add different types of action-cues.
+ * **Media cues:** Allow to add media-cues.
+   * **Media cue (from file) [CTRL+M]:** Allow to add multiple (audio) cues selecting the multimedia files.
+ * **Undo [CTRL+Z]:** Undo the last action (the last action is shown in the bottom of the window).
+ * **Redo [CTRL+Y]:** Redo the last undone action.
+ * **Select all [CTRL+A]:** Select all the cues.
+ * **Deselect all [CTRL+SHIFT+A]:** Deselect all the cues
+ * **Invert selection [CTRL+I]:** Invert the selection of all the cues.
+ * **Edit selected cues [CTRL+SHIFT+E]**: Open a multi-edit dialog for the selected cues.
+
 ## Layout menu
 
 This menu allows you to access layout and functionality and display options for the current view.
@@ -19,4 +36,5 @@ This menu allows you to access layout and functionality and display options for 
 #### List Layout
 **TODO**
 ## Tools
-**TODO**
+
+Plugins can add their entries or sub-menus here. (see the Plugin page)
