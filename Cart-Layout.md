@@ -1,4 +1,4 @@
-**Version:** _0.4dev_
+**Version:** _0.4_
 
 #### Cues in Cart Layout
 
@@ -21,6 +21,9 @@ Optional visual settings can be enabled/disabled via the `Layout` menu:
 Pages will be added automatically when needed (this behavior can be disabled), or manually, to do so two options are provided, in the top-bar `Layout > Add page` and `Layout > Add pages`, the first will add a single page (at the end), the second will show a dialog that allow to insert a custom number of pages.
 
 To remove a page, select the page to be removed, then `Layout > Remove current page`, a confirmation dialog will be shown, if `Yes` is clicked, then the page (and cues) will be deleted.
+
+##### Change page
+Pages can be switched using the tab bar on top of the layout or directional keys.
 
 ##### Cues Execution
 A mouse `Left-Click` will execute the default action of the clicked cue (e.g. if stopped, start the cue).
