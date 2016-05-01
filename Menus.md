@@ -1,32 +1,35 @@
+**Version:** _0.4_
+
 ## File menu
 
- * **New session (CTRL+N):** Open a new (empty) session, if the current session is not saved a confirmation dialog is shown.
- * **Open [CTRL+O]:** Open a saved session, if the current session is not saved a confirmation dialog is shown.
- * **Save session [CTRL+S]:** Save the current session.
- * **Save with name [CTRL+SHIFT+S]:** Save the current session in a new files.
- * **Preferences [CTRL+P]:** Open the application settings dialog.
- * **Toggle fullscreen [F11]:** Enable/Disable fullscreen mode.
+ * **New session `[CTRL+N]`:** Open a new (empty) session, if the current session is not saved a confirmation dialog is shown.
+ * **Open `[CTRL+O]`:** Open a saved session, if the current session is not saved a confirmation dialog is shown.
+ * **Save session `[CTRL+S]`:** Save the current session.
+ * **Save with name `[CTRL+SHIFT+S]`:** Save the current session in a new files.
+ * **Preferences `[CTRL+P]`:** Open the application settings dialog.
+ * **Toggle fullscreen `[F11]`:** Enable/Disable fullscreen mode.
+ * **Exit:** Close "Linux Show Player", if the current session is not saved a confirmation dialog is shown.
 
 ## Edit menu
 
  * **Action cues:** Allow to add different types of action-cues.
  * **Media cues:** Allow to add media-cues.
-   * **Media cue (from file) [CTRL+M]:** Allow to add multiple (audio) cues selecting the multimedia files.
- * **Undo [CTRL+Z]:** Undo the last action (the last action is shown in the bottom of the window).
- * **Redo [CTRL+Y]:** Redo the last undone action.
- * **Select all [CTRL+A]:** Select all the cues.
- * **Deselect all [CTRL+SHIFT+A]:** Deselect all the cues
- * **Invert selection [CTRL+I]:** Invert the selection of all the cues.
- * **Edit selected cues [CTRL+SHIFT+E]**: Open a multi-edit dialog for the selected cues.
+   * **Media cue (from file) `[CTRL+M]`:** Allow to add multiple (audio) cues selecting the multimedia files.
+ * **Undo `[CTRL+Z]`:** Undo the last action (the last action is shown in the bottom of the window).
+ * **Redo `[CTRL+Y]`:** Redo the last undone action.
+ * **Select all `[CTRL+A]`:** Select all the cues.
+ * **Deselect all `[CTRL+SHIFT+A]`:** Deselect all the cues
+ * **Invert selection `[CTRL+I]`:** Invert the selection of all the cues.
+ * **Edit selected cues `[CTRL+SHIFT+E]`:** Open a multi-edit dialog for the selected cues.
 
 ## Layout menu
 
-This menu allows you to access layout and functionality and display options for the current view.
+This menu allows you to access layout functionality and display options for the current view.
 
 #### Cart Layout
 
  * **Add page/Add pages:** Allows to add one or multiple pages on the current layout. Pages can be switched using the tab bar on top of the layout or directional keys.
- * **Remove current pages:** Remove the current page and all it's cues
+ * **Remove current pages:** Remove the current page and all its cues
  * **Countdown mode:** Cues will display the remaining time instead of the elapsed time.
  * **Show seek bars:** Media cues will display a seek bar, allowing to directly seek to a specific time of the cue.
  * **Show dB meters:** Media cues will display a dB meter on their right side.
@@ -34,7 +37,15 @@ This menu allows you to access layout and functionality and display options for 
  * **Accurate time:** When checked, cues will display play time with a precision of 0.1s. When unchecked the time is only precise down to 1s.
 
 #### List Layout
-**TODO**
-## Tools
 
-Plugins can add their entries or sub-menus here. (see the Plugin page)
+* **Show playing**: Show / hide the "Right List" and list control buttons;
+* **Show Db-Meters**: Show / hide the db-meters for running media-cues;
+* **Show seek bars**: Show / hide seek bars for running media-cues;
+* **Accurate timing**: Show / hide tens of seconds for running media-cues;
+* **Auto-change cue**: If enabled the next cue is "selected" automatically.
+
+## Tools
+Plugins can add their entries or sub-menus here (see the plugins pages).
+
+## About
+Info about "Linux Show Player" and some of the used technologies.
