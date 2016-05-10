@@ -1,15 +1,33 @@
-**Version:** _0.4dev_
+**Version:** _0.4_
 
 ### What is a Cue?
 
 Cues are the main component of every show/session.
-There are multiple types of cues able to perform different tasks, those can be subdivided in two main categories,
-playback cues, and action cues, the first ones are usually related to some media file or stream, the second ones are usually used to accomplish more complex interaction (e.g. start multiple cues at one), fading other cues parameters or interact with external devices or application using standard protocols.
+There are multiple types of cues able to perform different tasks, those can be subdivided in two main categories, _playback cues_, and _action cues_, the first ones are usually related to some media file or stream, the second ones are usually used to accomplish more complex interaction (e.g. start multiple cues at one), fading other cues parameters or interact with external devices or application using standard protocols.
 
 A cue can be _started_ to perform its task, _stopped_ or _paused_ to interrupt the task, when possible.
 
-Cues can have a duration, awh started those cues stay in a running state, in this state a cue can be stopped or paused and restarted, when allowed.
-Cues without a duration (or with a 0 duration) execute their task instantly.
+Cues can have a duration, when started those cues stay in a running state, in this state a cue can be stopped or paused and restarted, when allowed.
+Cues without a duration (or with a 0 duration) execute their task instantaneously.
+
+#### Cue options
+
+To access cue options, a dialog is provided, in this dialog different kind of options can be shown.<br \>
+Two basic group of options are provided for all the cues (excluding plugins):
+
+ * **Appearance:** Visual options **(some of them can be ignored by the layout)**
+   * **Cue name:** The name that identify the cue
+   * **Cue description:** A text for writing notes about the cue
+   * **Font size:** The font used to display the name
+   * **Font color:** The color of the font used to display the nam
+   * **Background color:** The background color of the cue
+ * **Cue:** General options for the cue
+   * **Pre wait:** Add a delay before the cue is started
+   * **Post wait:** Delay before `Next action` is executed
+   * **Next action:** What to do after `Post wait` **(can be ignored by the layout)**
+     * _Do Nothing:_ You know ...
+     * _Auto Next:_ Execute the next cue
+     * _Auto Follow:_ When the cue end, execute the next cue (`Post wait` value is ignored)
 
 ### Playback Cues
 #### Media Cue
