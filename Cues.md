@@ -28,6 +28,7 @@ Two basic group of options are provided for all the cues (excluding plugins):
      * _Do Nothing:_ You know ...
      * _Auto Next:_ Execute the next cue
      * _Auto Follow:_ When the cue end, execute the next cue (`Post wait` value is ignored)
+  * **Pause:** If supported, the default action when a cue is running is pause instead of stop
 
 ### Playback Cues
 #### Media Cue
@@ -39,10 +40,22 @@ A media cue doesn't playback directly the media, but rely on other components, t
 
 _Video playback support will be added in a future version_
 
+##### Options
+
+ * **Media cue:** General media options
+   * **Start time:** Time to skip from the media beginning
+   * **Stop time:** Time to skip before the cue end
+   * **Loop:** Number of repetitions after first play (-1 is infinite)
+ * [**Media settings:**](Media settings) Media options provided by the backend
+
 ### Action Cues
 #### Collection
 
 As the name suggest this cue allow to execute multiple cues at once, for each cue a different action can be specified. 
+
+##### Options
+
+ * **Edit Collection:** Add/Remove cues to the collection, for each cue a specific action can be set
 
 #### Stop All
 
@@ -52,13 +65,34 @@ This cue simply stop all the running cues, alternately can be configured to paus
 
 This cue allow to seek a media cue to a specified point.
 
+##### Options
+
+ * **Seek Settings**
+   * **Cue:** The target media-cue (a button is provided to select the target)
+   * **Seek:** The time to reach when seeking the media
+
 #### Volume Control
 
 A Volume Control cue allows to trigger a volume change/fade-in/out on a selected media cue.  
 
+##### Options
+
+ * **Volume Settings**
+   * **Cue:**  The target media-cue (a button is provided to select the target)
+   * **Volume:** The volume to reach (between 0.00 and 10.00, 1.00 is 100%)
+   * **Fade:** Volume fading options
+     * **Duration:** The volume fade duration in duration (if 0 the change is instantaneous)
+     * **Curve:** The fade curve
+
 #### MIDI Cue
 
 A MIDI cue allow to send a MIDI message to the MIDI output device used by the application (can be selected in the application preferences).
+
+##### Options
+
+ * **MIDI cue**
+   * **Message**: Set the message type to send and it's parameters
+
 The following messages are supported:
 
 * `note_on`
@@ -77,7 +111,13 @@ The following messages are supported:
 
 This cue allow to execute a shell command, until the command runs the cue is `running` and can be stopped, doing so the command is terminated. When the command fail an error is shown.
 
-To see the output LiSP should be launched from a terminal, by default the command output is discarded (can be enabled in cue options)
+To see the command output, LiSP should be launched from a terminal, and the discard output option must be disabled.
+
+##### Options
+
+ * **Command Cue**
+   * **Command:** the command line to be executed (as in a shell)
+   * **Discard output:** if enabled (the default) the command output is discarded
 
 ***
 
