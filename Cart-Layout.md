@@ -4,7 +4,7 @@
 
 The Cart Layout organize all the cues in grid like tabs/pages, cues are shown as buttons, like in the following image:
 
-![Cart Layout - Main View](https://ipfs.pics/ipfs/QmRnArRqUNombzYphbedKc3LEr8kLaKAkdvbtTrq5gssYR)
+![Cart Layout - Main View](https://www.dropbox.com/s/mob7lfn3uykk68x/cart_layout_main_view.png?raw=1)
 
 If the cue provide a duration, the current cue time is shown at the bottom of the button.
 Optional visual settings can be enabled/disabled via the `Layout` menu:
@@ -41,7 +41,7 @@ Cues can be copied or moved (into free spaces) inside a page or between differen
 #### Layout Options
 In the application settings `File > Preferences` or `CTRL+P` various options are provided:
 
-![Cart Layout - Settings](https://ipfs.pics/ipfs/QmUcMjZ9FWWBY6dpYNp42LTAKGAWoeaVyH4HtXG3RsvS9c)
+![Cart Layout - Settings](https://www.dropbox.com/s/jzvxbaonfquor6r/cart_layout_settings.png?raw=1)
 
 * `Default behaviours:` some of those are the default values for the cues visual options
 * `Grid size:` the page size, can be changed at any time but require a restart to be applied
