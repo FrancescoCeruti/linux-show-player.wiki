@@ -4,7 +4,7 @@
 
 The List Layout, as the name suggest, organize the cues in a (single) list
 
-![List Layout - Main View](https://ipfs.pics/ipfs/QmPTBBQGcJ56pc4VytKZiZBrqo9LSEkLqZGpS3xr6PiXDp)
+![List Layout - Main View](https://www.dropbox.com/s/jlsy6nxiwwmtx37/list_layuot_main_view.png?raw=1)
 
 ##### Top Panel
 * `Top left`: we can find the `GO` button, this will execute the selected cue and go forward;
@@ -49,4 +49,4 @@ Through the `Layout` menu in the top-bar, different options are provided:
 
 Their default values can be changed in application settings `File > Preferences` or `CTRL+P`
 
-![List Layout - Settings](https://ipfs.pics/ipfs/QmZ7Hqaoz3DnPsYFBafxZPtuK6wXe1z2ddifwZexk9V6TE)
+![List Layout - Settings](https://www.dropbox.com/s/84s1nvt0c8biv95/list_layout_settings.png?raw=1)
