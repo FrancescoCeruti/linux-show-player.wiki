@@ -34,7 +34,6 @@ Two basic group of options are provided for all the cues (excluding plugins):
 #### Media Cue
 
 Media cues allow you to playback audio<sup name="a1">[1](#f1)</sup> files, those files can be located on the computer disk or can be remote (url).
-Any media cue have always a non 0 duration and can be both paused and stopped.
 
 A media cue doesn't playback directly the media, but rely on other components, those can be configured adding and removing effects or controls (e.g. volume, equalizer, speed).
 
