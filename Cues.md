@@ -118,6 +118,8 @@ To see the command output, LiSP should be launched from a terminal, and the disc
    * **Command:** the command line to be executed (as in a shell)
    * **Discard output:** if enabled (the default) the command output is discarded
 
+For examples of commands to control external programs, see [Example commands](Example commands).
+
 ***
 
 _<a name="f1">[1]</a>: Any media file that contains audio can be used (only the audio will be reproduced) [↩](#a1)_
