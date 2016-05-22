@@ -3,4 +3,5 @@
   * [Cart Layout](Cart Layout)
   * [List Layout](List Layout)
 * [Cues](Cues)
+  * [Media settings](Media settings)
 * [Menus](Menus)
