@@ -1,5 +1,28 @@
 ## Linux Show Player
 
+
+## Introduction
+
+Linux Show Player (or LiSP for short) is a free cue player designed for sound-playback in stage production. The goal of the project is to provide a complete playback software for musical plays, theater shows and similar.
+
+_Note: Currently supports only the GNU/Linux platform._
+
+## Features
+
+   * Buttons matrix layout suited for touchscreens
+   * List layout suited for keyboards
+   * Pre/Post wait
+   * Undo/Redo changes
+   * Multiple concurrent cue playback
+   * Realtime sound effects: equalization, pitch shift, speed control, compression, ...
+   * Peak and ReplayGain normalization
+   * Remote control over network, between two or more sessions
+   * MIDI support for cue triggering
+   * MIDI cues (send MIDI messages)
+   * Large media-format support thanks to Gstreamer
+
+**[Website](http://linux-show-player.sourceforge.net/) - [Screenshots](http://linux-show-player.sourceforge.net/screenshots/) - [Downloads](https://github.com/FrancescoCeruti/linux-show-player/releases/)**
+
 **STATUS: DRAFT**
 
 ### Cues
