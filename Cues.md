@@ -22,6 +22,7 @@ Two basic group of options are provided for all the cues (excluding plugins):
    * **Font size:** The font used to display the name
    * **Font color:** The color of the font used to display the nam
    * **Background color:** The background color of the cue
+ * **Controller:** Keyboard shortcuts and midi assignations for the cue.
  * **Cue:** General options for the cue
    * **Pre wait:** Add a delay before the cue is started
    * **Post wait:** Delay before `Next action` is executed
