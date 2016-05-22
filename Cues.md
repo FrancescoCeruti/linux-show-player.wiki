@@ -147,6 +147,17 @@ To see the command output, LiSP should be launched from a terminal, and the disc
 
 For examples of commands to control external programs, see [Example commands](Example commands).
 
-***
+---------------------------
+
+
+### Moving/copying cues in the Cart view
+
+You can move cues on the Cart View grid using `CTRL+Drag&Drop`  
+You can copy (duplicate) cues on the Cart View grid using `SHIFT+Drag&Drop`
+
+### Selecting/Editing multiple cues
+
+You can select all cues at once using `Edit  > Select All` (`CTRL+A`), or toggle selection state of any cue by right-clicking on them and clicking `Select` (`CTRL+Left-Click` on the cue).  
+While multiple cues are selected, click `Edit > Edit selected media` (`CTRL+SHIFT+E`), then change the appropriate options. Changes will be applied to all selected cues.
 
 _<a name="f1">[1]</a>: Any media file that contains audio can be used (only the audio will be reproduced) [↩](#a1)_
