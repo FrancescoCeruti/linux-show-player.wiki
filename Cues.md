@@ -13,6 +13,7 @@ Cues without a duration (or with a 0 duration) execute their task instantaneousl
 #### Cue options
 
 To access cue options, a dialog is provided, in this dialog different kind of options can be shown.<br \>
+This dialog can be accessed by right-clicking the cue, then `Edit cue...`.<br/>
 Two basic group of options are provided for all the cues (excluding plugins):
 
  * **Appearance:** Visual options **(some of them can be ignored by the layout)**
