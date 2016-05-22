@@ -30,7 +30,10 @@ Two basic group of options are provided for all the cues (excluding plugins):
      * _Auto Follow:_ When the cue end, execute the next cue (`Post wait` value is ignored)
   * **Pause:** If supported, the default action when a cue is running is pause instead of stop
 
+-------------------------------------
+
 ### Playback Cues
+
 #### Media Cue
 
 Media cues allow you to playback audio<sup name="a1">[1](#f1)</sup> files, those files can be located on the computer disk or can be remote (url).
@@ -47,7 +50,10 @@ _Video playback support will be added in a future version_
    * **Loop:** Number of repetitions after first play (-1 is infinite)
  * [**Media settings:**](Media settings) Media options provided by the backend
 
+-------------------------------------
+
 ### Action Cues
+
 #### Collection
 
 As the name suggest this cue allow to execute multiple cues at once, for each cue a different action can be specified. 
@@ -56,9 +62,13 @@ As the name suggest this cue allow to execute multiple cues at once, for each cu
 
  * **Edit Collection:** Add/Remove cues to the collection, for each cue a specific action can be set
 
+-------------------------------------
+
 #### Stop All
 
 This cue simply stop all the running cues, alternately can be configured to pause instead of stopping (when the pause is not supported cues are stopped).
+
+-------------------------------------
 
 #### Seek Action
 
@@ -69,6 +79,8 @@ This cue allow to seek a media cue to a specified point.
  * **Seek Settings**
    * **Cue:** The target media-cue (a button is provided to select the target)
    * **Seek:** The time to reach when seeking the media
+
+-------------------------------------
 
 #### Volume Control
 
@@ -82,6 +94,8 @@ A Volume Control cue allows to trigger a volume change/fade-in/out on a selected
    * **Fade:** Volume fading options
      * **Duration:** The volume fade duration in duration (if 0 the change is instantaneous)
      * **Curve:** The fade curve
+
+-------------------------------------
 
 #### MIDI Cue
 
@@ -105,6 +119,8 @@ The following messages are supported:
 * `start`
 * `stop`
 * `continue`
+
+-------------------------------------
 
 #### Command Cue
 
