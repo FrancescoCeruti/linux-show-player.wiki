@@ -44,6 +44,13 @@ A media cue doesn't playback directly the media, but rely on other components, t
 
 _Video playback support will be added in a future version_
 
+The top-left color indicator in each Media cue shows the playback state:
+
+   * Grey: Stopped
+   * Green: Playing
+   * Orange: Paused
+
+
 ##### Options
 
  * **Media cue:** General media options
