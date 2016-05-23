@@ -1,4 +1,4 @@
-**Version:** _0.4dev_
+**Version:** _0.4_
 
 #### Cues in List Layout
 
@@ -29,7 +29,7 @@ The running media-cues are shown here, with some controls, stop, pause/restart, 
 To change the current cue, directional keys can be used to go up and down into the list, alternatively `Left-Clicking` the cue will set it as current.
 
 ##### Cues Execution
-To execute the current cue, press `Space` or use the `GO` button.
+To execute the current cue, press `Space` (can be changed in the layout options) or use the `GO` button.
 
 ##### Cues Editing
 The setting dialog for a cue can be opened in two ways: `Right-Click > Edit cue` or `Double-Click` the cue.
@@ -43,10 +43,15 @@ Cues can be selected/deselected for multi-editing with `Right-Click > Select` or
 Through the `Layout` menu in the top-bar, different options are provided:
 * `Show playing`: show/hide the "Right List" and list control buttons;
 * `Show Db-Meters`: show/hide the db-meters for running media-cues;
+* `Show accurate time`: show/hide tens of seconds for running media-cues;
 * `Show seek bars`: show/hide seek bars for running media-cues;
-* `Accurate timing`: show/hide tens of seconds for running media-cues;
-* `Auto-change cue`: if disabled the next cue will not be selected automatically.
+* `Auto-select next cue`: if disabled the next cue will not be selected automatically;
 
-Their default values can be changed in application settings `File > Preferences` or `CTRL+P`
+Their default values can be changed in application settings `File > Preferences` or `CTRL+P`,
+additionally to the following options:
+* `At list end`: define the selection behavior on the last cue when `Auto-select next cue` is enabled:
+  * `Stop`: the selection doesn't change when the last cue is executed;
+  * `Restart`: the selection is moved back to the first cue.
+* `Go shortcut`: define up to 4 key-combination that can be used to execute the current cue, to do so, double click the edit-area, then enter your keys combinations.
 
 ![List Layout - Settings](https://www.dropbox.com/s/84s1nvt0c8biv95/list_layout_settings.png?raw=1)
