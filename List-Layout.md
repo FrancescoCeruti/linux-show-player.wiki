@@ -4,7 +4,7 @@
 
 The List Layout, as the name suggest, organize the cues in a (single) list
 
-![List Layout - Main View](https://www.dropbox.com/s/jlsy6nxiwwmtx37/list_layuot_main_view.png?raw=1)
+![List Layout - Main View](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/list_layout_main_view.png)
 
 ##### Top Panel
 * `Top left`: we can find the `GO` button, this will execute the selected cue and go forward;
@@ -54,4 +54,4 @@ additionally to the following options:
   * `Restart`: the selection is moved back to the first cue.
 * `Go shortcut`: define up to 4 key-combination that can be used to execute the current cue, to do so, double click the edit-area, then enter your keys combinations.
 
-![List Layout - Settings](https://www.dropbox.com/s/84s1nvt0c8biv95/list_layout_settings.png?raw=1)
+![List Layout - Settings](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/cart_layout_settings.png)
