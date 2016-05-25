@@ -1,4 +1,4 @@
-## Linux Show Player
+![Linux Show Player - Logo](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/site_logo.png)
 
 
 ## Introduction
