@@ -1,3 +1,5 @@
+**Table of contents**
+
 * [Home](Home)
 * [Layouts](Layouts)
   * [Cart Layout](Cart Layout)
