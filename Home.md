@@ -22,3 +22,9 @@ _Note: Currently supports only the GNU/Linux platform._
    * Large media-format support thanks to Gstreamer
 
 **[Website](http://linux-show-player.sourceforge.net/) - [Screenshots](http://linux-show-player.sourceforge.net/screenshots/) - [Downloads](https://github.com/FrancescoCeruti/linux-show-player/releases/) - [Issues](https://github.com/FrancescoCeruti/linux-show-player/issues)**
+
+## Documentation
+
+Browse the documentation by following the links in the sidebar (Table of Contents and Pages).
+
+You can help [improving the documentation](https://github.com/FrancescoCeruti/linux-show-player/issues/15).
