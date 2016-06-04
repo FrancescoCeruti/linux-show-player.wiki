@@ -1,10 +1,12 @@
 **Version:** _0.4_
 
-_TODO_
-
 ## Pipeline
 
 Media cues consist in a pipeline, in which each element outputs to the next. The pipe order can be rearranged, and processing elements can be added/removed by pressing the `Change pipe` button.
+
+![Media Settings](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/media_settings.png)  |  ![Media Settings](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/media_settings_change_pipe.png)
+:-------------------------:|:-------------------------:
+ Elements settings         | Choose elements
 
 ## Input elements:
 
@@ -30,44 +32,70 @@ Used for audio-processing or data-probing, in some case the order can affect the
 
 #### Fade
 
-_TODO_
+Allow to add fade-in and fade-out when the media is `started`, `paused` or `stopped`.
+
+ * `Fade In`:
+   * `Duration`: the fade duration in seconds (in the UI as "Time")
+   * `Curve`: the fade-in curve (in the UI as "Exponent")
+     * _Linear_
+     * _Quadratic_
+     * _Quadratic2_
+ * `Fade Out`:
+   * `Duration`: the fade duration in seconds (in the UI as "Time")
+   * `Curve`: the fade-out curve (in the UI as "Exponent")
+     * _Linear_
+     * _Quadratic_
+     * _Quadratic2_
 
 #### Volume
 
-_TODO_
+Allow to change the volume level, or mute the media.
+
+ * `Volume`: volume level in dB (can be muted)
+ * `Normalized Volume`: parameter used by other components (e.g. ReplayGain) to normalize the volume level without affecting user values, the user can only reset the value (to 0dB).
 
 #### Equalizer-10bands
 
-_TODO_
+Allow to equalize the media with 10 frequency bands [30Hz-15KHz].
 
 #### DbMeter
 
-_TODO_
+Allow external component to get the current level, used for UI visualization.
+
+ * `Time between levels`: millisecond between one extracted value and the next _low values will use a lot of CPU_
+ * `Peak TTL`: Time To Live of decay peak before it falls back (in milliseconds)
+ * `Peak falloff`: Decay rate of decay peak after TTL (in dB/sec)
 
 #### Speed
 
-_TODO_
-
+Speedup or slowdown the media, without affecting the pitch.
 
 #### Personalized
 
-_TODO_
+Allow to manually create a custom GStreamer bin using the framework syntax, more informations can be found on the [GStreamer wiki](https://gstreamer.freedesktop.org/documentation/)
 
 #### Pitch
 
-_TODO_
+Allow to change the media pitch by semitones.
 
 #### Compressor/Expander
 
-_TODO_
+Provide [Dynamic range compression](https://en.wikipedia.org/wiki/Dynamic_range_compression).
+
+ * `Type`:
+   * _Compressor_
+   * _Expander_
+ * `Curve shape`: Selects how the ratio should be applied
+   * `Hard Knee`: smooth
+   * `Soft Knee`: hard
+ * `Ratio`: Ratio that should be applied
+ * `Threshold`: Threshold until the filter is activated (in dB)
 
 #### Pan
 
-_TODO_
+Allow to control stereo panorama (left <-> right).
 
-#### Speed
-
-_TODO_
+**When used the audio output will be forced to stereo**
 
 ### Output elements
 
