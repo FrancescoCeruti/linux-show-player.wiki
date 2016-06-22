@@ -1,7 +1,5 @@
 **Version:** _0.4_
 
-## Triggers
-
 This plugin allow to create triggers based on cues event, and to assign them a specific action on another cue.<br \>
 Triggers can be added/removed and modified from the cue-settings dialog of the cue from which the event is generated (source):
 
