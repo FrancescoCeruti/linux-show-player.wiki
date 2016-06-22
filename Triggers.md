@@ -7,7 +7,7 @@ Triggers can be added/removed and modified from the cue-settings dialog of the c
 
 ![Linux Show Player - Triggers cue settings](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/triggers_cue_settings.png)
 
-_Note_ : to remove a trigger it must be selected, to do so, click in an empty area of the trigger row.
+_Note_ : to remove a trigger, it must be selected, to do so, click in an empty area of the trigger row.
 
 <br \>
 Depending on the source and the target, the following are available:
