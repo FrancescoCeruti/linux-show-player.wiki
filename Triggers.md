@@ -2,12 +2,14 @@
 
 ## Triggers
 
-This plugin allow to create triggers based on cues event, and to assign them a specific action on another cue.Triggers can be added/removed and modified from the cue-settings dialog of the cue from which the event is generated (source):
+This plugin allow to create triggers based on cues event, and to assign them a specific action on another cue.<br \>
+Triggers can be added/removed and modified from the cue-settings dialog of the cue from which the event is generated (source):
 
 ![Linux Show Player - Triggers cue settings](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/triggers_cue_settings.png)
 
 _Note_ : to remove a trigger it must be selected, to do so, click in an empty area of the trigger row.
 
+<br \>
 Depending on the source and the target, the following are available:
   * **Events**
     * _Started_ : The cue is started (after pre-wait)
