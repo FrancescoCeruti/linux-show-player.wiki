@@ -7,5 +7,5 @@
 * [Cues](Cues)
   * [Media settings](Media settings)
 * [Menus](Menus)
-* [Modules & Plugins](Modules & Plugins)
+* Modules & Plugins
   * [Triggers](Triggers)
