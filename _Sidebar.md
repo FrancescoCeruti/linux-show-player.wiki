@@ -8,3 +8,4 @@
   * [Media settings](Media settings)
 * [Menus](Menus)
 * [Modules & Plugins](Modules & Plugins)
+  * [Triggers](Triggers)
