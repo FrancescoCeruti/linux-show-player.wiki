@@ -10,3 +10,4 @@
 * Modules & Plugins
   * [ReplayGain](ReplayGain & Normalization)
   * [Triggers](Triggers)
+  * [Synchronization](Synchronization)
