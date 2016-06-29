@@ -11,3 +11,4 @@
   * [ReplayGain](ReplayGain & Normalization)
   * [Triggers](Triggers)
   * [Synchronization](Synchronization)
+* [Keyboard/MIDI cue controls](Keyboard/MIDI cue controls)
