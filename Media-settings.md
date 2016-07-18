@@ -18,7 +18,7 @@ Read and decode data from a URI (usually a URL), can be a local file or a remote
 
  * `Source`: the URI to look for data (a "find file" button is provided for searching local files)
  * `Buffering`: buffering options (for slower random access media such as a network file server):
-   * `Buffering`: enable buffering;
+   * `Use Buffering`: enable buffering;
    * `Attempt download on network`: attempt to download the entire file on disk;
    * `Buffer size`: buffer size in bytes, -1 will use the default value;
 
