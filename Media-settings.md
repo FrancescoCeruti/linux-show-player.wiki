@@ -12,7 +12,7 @@ Media cues consist in a pipeline, in which each element outputs to the next. The
 
 Feed the pipeline with data
 
-#### URI Input
+### URI Input
 
 Read and decode data from a URI (usually a URL), can be a local file or a remote one (eg: http://docs.gstreamer.com/media/sintel_cropped_multilingual.webm)
 
@@ -22,7 +22,7 @@ Read and decode data from a URI (usually a URL), can be a local file or a remote
    * `Attempt download on network`: attempt to download the entire file on disk;
    * `Buffer size`: buffer size in bytes, -1 will use the default value;
 
-#### Auto Src
+### Auto Src
 
 Get the audio from the system-default input device (eg: microphone), no option is provided
 
@@ -30,7 +30,7 @@ Get the audio from the system-default input device (eg: microphone), no option i
 
 Used for audio-processing or data-probing, in some case the order can affect the results
 
-#### Fade
+### Fade
 
 Allow to add fade-in and fade-out when the media is `started`, `paused` or `stopped`.
 
@@ -47,18 +47,18 @@ Allow to add fade-in and fade-out when the media is `started`, `paused` or `stop
      * _Quadratic_
      * _Quadratic2_
 
-#### Volume
+### Volume
 
 Allow to change the volume level, or mute the media.
 
  * `Volume`: volume level in dB (can be muted)
  * `Normalized Volume`: parameter used by other components (e.g. ReplayGain) to normalize the volume level without affecting user values, the user can only reset the value (to 0dB).
 
-#### Equalizer-10bands
+### Equalizer-10bands
 
 Allow to equalize the media with 10 frequency bands [30Hz-15KHz].
 
-#### DbMeter
+### DbMeter
 
 Allow external component to get the current level, used for UI visualization.
 
@@ -66,19 +66,19 @@ Allow external component to get the current level, used for UI visualization.
  * `Peak TTL`: Time To Live of decay peak before it falls back (in milliseconds)
  * `Peak falloff`: Decay rate of decay peak after TTL (in dB/sec)
 
-#### Speed
+### Speed
 
 Speedup or slowdown the media, without affecting the pitch.
 
-#### Personalized
+### Personalized
 
 Allow to manually create a custom GStreamer bin using the framework syntax, more informations can be found on the [GStreamer wiki](https://gstreamer.freedesktop.org/documentation/)
 
-#### Pitch
+### Pitch
 
 Allow to change the media pitch by semitones.
 
-#### Compressor/Expander
+### Compressor/Expander
 
 Provide [Dynamic range compression](https://en.wikipedia.org/wiki/Dynamic_range_compression).
 
@@ -91,30 +91,30 @@ Provide [Dynamic range compression](https://en.wikipedia.org/wiki/Dynamic_range_
  * `Ratio`: Ratio that should be applied
  * `Threshold`: Threshold until the filter is activated (in dB)
 
-#### Pan
+### Pan
 
 Allow to control stereo panorama (left <-> right).
 
 **When used the audio output will be forced to stereo**
 
-### Output elements
+## Output elements
 
 Push data to an output device
 
-#### Auto sink
+### Auto sink
 
 Use the system-default output device, no option is provided.
 
-#### ALSA sink
+### ALSA sink
 
 Output to an ALSA device
  * `ALSA device`: the output device to be used (parsed form asound configuration file)
 
-#### PulseAudio sink
+### PulseAudio sink
 
 Output to the default pulseaudio output device, no option is provided.
 
-#### Jack sink
+### Jack sink
 
 Output to [Jack](http://www.jackaudio.org/) server
  * `Server name`: the Jack server to connect to;
