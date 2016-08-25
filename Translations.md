@@ -23,6 +23,8 @@ This can be done [here](https://github.com/FrancescoCeruti/linux-show-player/iss
 
 I will not wait forever for translations, if possible I'll try to contact the translators, if they leave some contact. If a translation become "obsolete" it will be marked as such in list above.
 
+I'd like to include the translators names on this page and on the about dialog of LiSP, unless they don't want, so let me know what to write :)
+
 ### Requirements
 
 All the tools should be provided by your distro:
