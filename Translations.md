@@ -1,7 +1,5 @@
 **Version:** _0.4_
 
-## IN PROGRESS
-
 Linux Show Player provide multi-language support, the following translation are provided:
 
 * English _(Native)_
