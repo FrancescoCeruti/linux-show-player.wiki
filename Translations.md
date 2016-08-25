@@ -1,4 +1,4 @@
-**Version:** _0.4_
+**Version:** _0.4.1_
 
 Linux Show Player provide multi-language support, the following translations are provided:
 
@@ -34,7 +34,7 @@ All the tools should be provided by your distro:
   * Debian/Ubuntu: `qttools-dev-tools`
 
 Now you need a copy of the Linux Show Player source code:
-* _For an existing version_: download the source code from the release page
+* _For an existing version_: download the source code from the release page, **only 0.4.1 and later**
 * _Developing version (git version)_: download from the main repository page
 * _Preferred way_: if you know how, create a fork on github, so that you can send pull-requests
 
