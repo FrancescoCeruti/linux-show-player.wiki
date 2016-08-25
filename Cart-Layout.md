@@ -44,4 +44,4 @@ In the application settings `File > Preferences` or `CTRL+P` various options are
 ![Cart Layout - Settings](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/cart_layout_settings.png)
 
 * `Default behaviours:` some of those are the default values for the cues visual options
-* `Grid size:` the page size, can be changed at any time but require a restart to be applied
+* `Grid size:` change how many cues are visible per page, can be changed at any time but require a restart to be applied
