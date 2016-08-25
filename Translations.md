@@ -1,11 +1,11 @@
 **Version:** _0.4_
 
-Linux Show Player provide multi-language support, the following translation are provided:
+Linux Show Player provide multi-language support, the following translations are provided:
 
 * English _(Native)_
 * Italian
 
-If you want to add your language below you will find a simple how-to. If you fin errors/inaccuracy in the translations, or in the english version, please report them on [GitHub](https://github.com/FrancescoCeruti/linux-show-player/issues).
+If you want to add your language below you will find a simple how-to. If you find errors/inaccuracy in the translations, or in the english version, please report them on [GitHub](https://github.com/FrancescoCeruti/linux-show-player/issues).
 
 ## How To Translate
 
