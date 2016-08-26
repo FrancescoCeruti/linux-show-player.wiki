@@ -70,9 +70,9 @@ First, you need to "release" a .qm file for every .ts, you can do that using QtL
 To find the installation directory, run this command `python3 -c "import site; print(site.getsitepackages())"`, the output will show the possible locations of LiSP, search for the `lisp` directory in those.
 
 Copy the .qm files in the "same" location of the .ts files in the source code:
-* _lisp/i18n/_
-* _lisp/modules/<module>/i18n/_
-* _lisp/plugin/<plugin>/i18n/_
+* `lisp/i18n/`
+* `lisp/modules/<module>/i18n/`
+* `lisp/plugin/<plugin>/i18n/`
 
 ### Suggestions and references
 
