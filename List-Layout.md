@@ -1,5 +1,3 @@
-**Version:** _0.4_
-
 #### Cues in List Layout
 
 The List Layout, as the name suggest, organize the cues in a (single) list

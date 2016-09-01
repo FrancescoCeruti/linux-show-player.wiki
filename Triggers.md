@@ -1,5 +1,3 @@
-**Version:** _0.4_
-
 ### Plugin purpose
 This plugin allow to create triggers based on cues events, and to assign them a specific action on another cue.
 

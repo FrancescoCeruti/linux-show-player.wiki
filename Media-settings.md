@@ -1,5 +1,3 @@
-**Version:** _0.4_
-
 ## Pipeline
 
 Media cues consist in a pipeline, in which each element outputs to the next. The pipe order can be rearranged, and processing elements can be added/removed by pressing the `Change pipe` button.

@@ -1,5 +1,3 @@
-**Version:** _0.4_
-
 ### What is a Cue?
 
 Cues are the main component of every show/session.

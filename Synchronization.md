@@ -1,5 +1,3 @@
-**Version:** _0.4_
-
 ### Plugin purpose
 
 The goal of this plugin is to allow two or more LiSP sessions running on different PCs to be synchronized during a performance (no edit synchronization). The two session are supposed to be identical, so, only user interaction with the cues are replicated on other sessions.

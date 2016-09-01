@@ -1,5 +1,3 @@
-**Version:** _0.4_
-
 #### Cues in Cart Layout
 
 The Cart Layout organize all the cues in grid like tabs/pages, cues are shown as buttons, like in the following image:

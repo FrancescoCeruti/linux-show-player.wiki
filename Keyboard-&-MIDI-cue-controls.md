@@ -1,5 +1,3 @@
-**Version:** _0.4_
-
 ### Plugin purpose
 
 Provide live control over cues using keyboard shortcuts and MIDI notes.

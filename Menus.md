@@ -1,5 +1,3 @@
-**Version:** _0.4_
-
 ## File menu
 
  * **New session `[CTRL+N]`:** Open a new (empty) session, if the current session is not saved a confirmation dialog is shown.
