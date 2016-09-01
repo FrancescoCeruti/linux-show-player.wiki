@@ -12,4 +12,5 @@
   * [Triggers](Triggers)
   * [Synchronization](Synchronization)
   * [Keyboard & MIDI cue controls](Keyboard & MIDI cue controls)
+  * [Session URI editor](Session-URI-editor)
 * [Translations](Translations)
