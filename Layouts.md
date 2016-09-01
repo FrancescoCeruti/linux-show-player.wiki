@@ -1,5 +1,3 @@
-**Version:** _0.4_
-
 ### What is a Layout?
 
 A layout is the main UI component of LiSP, depending on the chosen layout the cue disposition and appearance can change. Currently two layout are available:
