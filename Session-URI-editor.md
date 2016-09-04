@@ -1,5 +1,3 @@
-**Version**: _0.4_
-
 ### Module purpose
 
 This module provide a simple utility that allow to replace the media-files "paths" stored into a session file, this allow to move a show to a different PC with media-files located in different directories.
