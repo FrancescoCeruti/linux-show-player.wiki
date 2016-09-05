@@ -71,9 +71,13 @@ As the name suggest this cue allow to execute multiple cues at once, for each cu
 
  * **Edit Collection:** Add/Remove cues to the collection, for each cue a specific action can be set
 
+-------------------------------------
+
 ### Stop All Cue
 
 This cue simply stop all the running cues, alternately can be configured to pause instead of stopping (when the pause is not supported cues are stopped).
+
+-------------------------------------
 
 ### Seek Action Cue
 
@@ -84,6 +88,8 @@ This cue allow to seek a media cue to a specified point.
  * **Seek Settings**
    * **Cue:** The target media-cue (a button is provided to select the target)
    * **Seek:** The time to reach when seeking the media
+
+-------------------------------------
 
 ### Volume Control Cue
 
@@ -97,6 +103,8 @@ A Volume Control cue allows to trigger a volume change/fade-in/out on a selected
    * **Fade:** Volume fading options
      * **Duration:** The volume fade duration in duration (if 0 the change is instantaneous)
      * **Curve:** The fade curve
+
+-------------------------------------
 
 ### MIDI Cue
 
@@ -121,6 +129,8 @@ The following messages are supported:
 * `stop`
 * `continue`
 
+-------------------------------------
+
 ### Command Cue
 
 This cue allow to execute a shell command, until the command runs the cue is `running` and can be stopped, doing so the command is terminated. When the command fail an error is shown.
@@ -135,9 +145,7 @@ To see the command output, LiSP should be launched from a terminal, and the disc
 
 For examples of commands to control external programs, see [Example commands](Example commands).
 
----------------------------
-
-
+-------------------------------------
 ## Moving/copying cues in the Cart view
 
 You can move cues on the Cart View grid using `CTRL+Drag&Drop`  
