@@ -1,4 +1,4 @@
-### What is a Cue?
+## What is a Cue?
 
 Cues are the main component of every show/session.
 There are multiple types of cues able to perform different tasks, those can be subdivided in two main categories, _playback cues_, and _action cues_, the first ones are usually related to some media file or stream, the second ones are usually used to accomplish more complex interaction (e.g. start multiple cues at one), fading other cues parameters or interact with external devices or application using standard protocols.
@@ -8,7 +8,7 @@ A cue can be _started_ to perform its task, _stopped_ or _paused_ to interrupt t
 Cues can have a duration, when started those cues stay in a running state, in this state a cue can be stopped or paused and restarted, when allowed.
 Cues without a duration (or with a 0 duration) execute their task instantaneously.
 
-### Cue options
+## Cue options
 
 To access cue options, a dialog is provided, in this dialog different kind of options can be shown.<br \>
 This dialog can be accessed by right-clicking the cue, then `Edit cue...`.<br/>
@@ -32,9 +32,9 @@ Two basic group of options are provided for all the cues (excluding plugins):
 
 -------------------------------------
 
-### Playback Cues
+## Playback Cues
 
-#### Media Cue
+### Media Cue
 
 Media cues allow you to playback audio<sup name="a1">[1](#f1)</sup> files, those files can be located on the computer disk or can be remote (url).
 
@@ -61,9 +61,9 @@ The top-left color indicator in each Media cue shows the playback state:
 
 -------------------------------------
 
-### Action Cues
+## Action Cues
 
-#### Collection Cue
+### Collection Cue
 
 As the name suggest this cue allow to execute multiple cues at once, for each cue a different action can be specified. 
 
@@ -71,11 +71,11 @@ As the name suggest this cue allow to execute multiple cues at once, for each cu
 
  * **Edit Collection:** Add/Remove cues to the collection, for each cue a specific action can be set
 
-#### Stop All Cue
+### Stop All Cue
 
 This cue simply stop all the running cues, alternately can be configured to pause instead of stopping (when the pause is not supported cues are stopped).
 
-#### Seek Action Cue
+### Seek Action Cue
 
 This cue allow to seek a media cue to a specified point.
 
@@ -85,7 +85,7 @@ This cue allow to seek a media cue to a specified point.
    * **Cue:** The target media-cue (a button is provided to select the target)
    * **Seek:** The time to reach when seeking the media
 
-#### Volume Control Cue
+### Volume Control Cue
 
 A Volume Control cue allows to trigger a volume change/fade-in/out on a selected media cue.  
 
@@ -98,7 +98,7 @@ A Volume Control cue allows to trigger a volume change/fade-in/out on a selected
      * **Duration:** The volume fade duration in duration (if 0 the change is instantaneous)
      * **Curve:** The fade curve
 
-#### MIDI Cue
+### MIDI Cue
 
 A MIDI cue allow to send a MIDI message to the MIDI output device used by the application (can be selected in the application preferences).
 
@@ -121,7 +121,7 @@ The following messages are supported:
 * `stop`
 * `continue`
 
-#### Command Cue
+### Command Cue
 
 This cue allow to execute a shell command, until the command runs the cue is `running` and can be stopped, doing so the command is terminated. When the command fail an error is shown.
 
@@ -138,12 +138,12 @@ For examples of commands to control external programs, see [Example commands](Ex
 ---------------------------
 
 
-### Moving/copying cues in the Cart view
+## Moving/copying cues in the Cart view
 
 You can move cues on the Cart View grid using `CTRL+Drag&Drop`  
 You can copy (duplicate) cues on the Cart View grid using `SHIFT+Drag&Drop`
 
-### Selecting/Editing multiple cues
+## Selecting/Editing multiple cues
 
 You can select all cues at once using `Edit  > Select All` (`CTRL+A`), or toggle selection state of any cue by right-clicking on them and clicking `Select` (`CTRL+Left-Click` on the cue).  
 While multiple cues are selected, click `Edit > Edit selected media` (`CTRL+SHIFT+E`), then change the appropriate options. Changes will be applied to all selected cues.
