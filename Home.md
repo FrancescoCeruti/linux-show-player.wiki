@@ -9,7 +9,7 @@ _Note: Currently supports only the GNU/Linux platform._
 
 ## Features
 
-   * Buttons matrix layout suited for touchscreens
+   * Cart (Buttons matrix) layout suited for touchscreens
    * List layout suited for keyboards
    * Pre/Post wait
    * Undo/Redo changes
@@ -20,6 +20,7 @@ _Note: Currently supports only the GNU/Linux platform._
    * MIDI support for cue triggering
    * MIDI cues (send MIDI messages)
    * Large media-format support thanks to Gstreamer
+   * Multi-language support (see [transifex](https://www.transifex.com/linux-show-player/linux-show-player/) for a list of supported languages) 
 
 **[Website](http://linux-show-player.sourceforge.net/) - [Screenshots](http://linux-show-player.sourceforge.net/screenshots/) - [Downloads](https://github.com/FrancescoCeruti/linux-show-player/releases/) - [Issues](https://github.com/FrancescoCeruti/linux-show-player/issues)**
 

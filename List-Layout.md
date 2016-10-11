@@ -39,13 +39,13 @@ Cues can be selected/deselected for multi-editing with `Right-Click > Select` or
 
 #### Layout Options
 Through the `Layout` menu in the top-bar, different options are provided:
-* `Show playing`: show/hide the "Right List" and list control buttons;
-* `Show Db-Meters`: show/hide the db-meters for running media-cues;
+* `Show playing cues`: show/hide the "Right List" and list control buttons;
+* `Show dB-Meters`: show/hide the db-meters for running media-cues;
 * `Show accurate time`: show/hide tens of seconds for running media-cues;
-* `Show seek bars`: show/hide seek bars for running media-cues;
+* `Show seek-bars`: show/hide seek bars for running media-cues;
 * `Auto-select next cue`: if disabled the next cue will not be selected automatically;
 
-Their default values can be changed in application settings `File > Preferences` or `CTRL+P`,
+Their default values can be changed in application settings `File > Preferences`,
 additionally to the following options:
 * `At list end`: define the selection behavior on the last cue when `Auto-select next cue` is enabled:
   * `Stop`: the selection doesn't change when the last cue is executed;

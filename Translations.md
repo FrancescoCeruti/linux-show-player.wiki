@@ -62,7 +62,7 @@ The generated .ts file can be opened using Qt Linguistic. The official guide can
 
 ### Update the translation files
 
-To update the translations file run again `./i18n_update.py <locale-code(s)>`, to remove old and obsolete entries run `./i18n_update.py -n <locale-code(s)>`, **my raccomandation is to cleanup those only after you finish to update all the entries.**
+To update the translations file run again `./i18n_update.py <locale-code(s)>`, to remove old and obsolete entries run `./i18n_update.py -n <locale-code(s)>`, **my recommendation is to cleanup those only after you finish to update all the entries.**
 
 ### Including the files in LiSP
 
@@ -72,7 +72,7 @@ If you have forked the repo, just send a pull-request, otherwise send me the fil
 
 Can't wait? To use your translations you need to copy them in the linux-show-player installation directory.
 
-First, you need to "release" a .qm file for every .ts, you can do that using QtLinguist.
+First, you need to "release" a .qm file for every .ts, you can do that using QtLinguist, or via `./i18n_update.py -q <locale-code(s)>`
 
 To find the installation directory, run this command `python3 -c "import site; print(site.getsitepackages())"`, the output will show the possible locations of LiSP, search for the `lisp` directory in those.
 

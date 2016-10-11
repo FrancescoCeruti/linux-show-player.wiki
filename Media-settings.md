@@ -50,13 +50,13 @@ Allow to add fade-in and fade-out when the media is `started`, `paused` or `stop
 Allow to change the volume level, or mute the media.
 
  * `Volume`: volume level in dB (can be muted)
- * `Normalized Volume`: parameter used by other components (e.g. ReplayGain) to normalize the volume level without affecting user values, the user can only reset the value (to 0dB).
+ * `Normalized Volume`: parameter used by other components (e.g. ReplayGain) to normalize the volume level without affecting user values, you can only reset the value (to 0dB).
 
-### Equalizer-10bands
+### 10 Bands Equalizer
 
 Allow to equalize the media with 10 frequency bands [30Hz-15KHz].
 
-### DbMeter
+### dB Meter
 
 Allow external component to get the current level, used for UI visualization.
 
@@ -68,7 +68,7 @@ Allow external component to get the current level, used for UI visualization.
 
 Speedup or slowdown the media, without affecting the pitch.
 
-### Personalized
+### Custom Element
 
 Allow to manually create a custom GStreamer bin using the framework syntax, more informations can be found on the [GStreamer wiki](https://gstreamer.freedesktop.org/documentation/)
 
@@ -89,7 +89,7 @@ Provide [Dynamic range compression](https://en.wikipedia.org/wiki/Dynamic_range_
  * `Ratio`: Ratio that should be applied
  * `Threshold`: Threshold until the filter is activated (in dB)
 
-### Pan
+### Audio Pan
 
 Allow to control stereo panorama (left <-> right).
 
@@ -118,6 +118,7 @@ Output to [Jack](http://www.jackaudio.org/) server
  * `Server name`: the Jack server to connect to;
  * `Edit connection`: open a dialog that allow to change channel connections;
 
-**Unless the cue is created with `Jack sink` as output, by default channels are all disconnected**
-
-**If no instance of a Jack-server is found a new one is started**
+Note that:
+ * **Unless the cue is created with `Jack sink` as output, by default channels are all disconnected**
+ * **The connections to Jack are opened/closed when the cue start/stop**
+ * **If no instance of a Jack-server is found a new one is started**

@@ -16,11 +16,10 @@ Two basic group of options are provided for all the cues (excluding plugins):
 
  * **Appearance:** Visual options **(some of them can be ignored by the layout)**
    * **Cue name:** The name that identify the cue
-   * **Cue description:** A text for writing notes about the cue
+   * **Description/Note:** A text for writing notes about the cue
    * **Font size:** The font used to display the name
    * **Font color:** The color of the font used to display the nam
    * **Background color:** The background color of the cue
- * **Controller:** Keyboard shortcuts and midi assignations for the cue.
  * **Cue:** General options for the cue
    * **Pre wait:** Add a delay before the cue is started
    * **Post wait:** Delay before `Next action` is executed
@@ -29,6 +28,11 @@ Two basic group of options are provided for all the cues (excluding plugins):
      * _Auto Next:_ Execute the next cue
      * _Auto Follow:_ When the cue end, execute the next cue (`Post wait` value is ignored)
   * **Pause:** If supported, the default action when a cue is running is pause instead of stop
+
+The following are provided by plugins:
+
+  * **Cue Control:** Keyboard shortcuts and midi assignations for the cue.
+  * **Triggers:** Control other cues using events.
 
 -------------------------------------
 
@@ -44,7 +48,7 @@ _Video playback support will be added in a future version_
 
 ![](https://raw.githubusercontent.com/nodiscc/dropbin/master/media-cues.png)
 
-The top-left color indicator in each Media cue shows the playback state:
+In Cart-Layout, the top-left color indicator in each Media cue shows the playback state:
 
    * Grey: Stopped
    * Green: Playing
@@ -53,11 +57,11 @@ The top-left color indicator in each Media cue shows the playback state:
 
 **Options:**
 
- * **Media cue:** General media options
+ * **Media-Cue:** General media options
    * **Start time:** Time to skip from the media beginning
    * **Stop time:** Time to skip before the cue end
    * **Loop:** Number of repetitions after first play (-1 is infinite)
- * [**Media settings:**](Media settings) Media options provided by the backend
+ * [**Media Settings:**](Media settings) Media options provided by the backend
 
 -------------------------------------
 
@@ -69,13 +73,15 @@ As the name suggest this cue allow to execute multiple cues at once, for each cu
 
 **Options:**
 
- * **Edit Collection:** Add/Remove cues to the collection, for each cue a specific action can be set
+ * **Edit Collection:** Add/Remove cues to the collection, for each cue a specific action can be set.
+
+_In the list double-click values to edit them_ 
 
 -------------------------------------
 
 ### Stop All Cue
 
-This cue simply stop all the running cues, alternately can be configured to pause instead of stopping (when the pause is not supported cues are stopped).
+This cue simply stop all the running cues, alternately can be configured to pause (when the pause is not supported cues are stopped).
 
 -------------------------------------
 
@@ -99,7 +105,7 @@ A Volume Control cue allows to trigger a volume change/fade-in/out on a selected
 
  * **Volume Settings**
    * **Cue:**  The target media-cue (a button is provided to select the target)
-   * **Volume:** The volume to reach (between 0.00 and 10.00, 1.00 is 100%)
+   * **Volume:** The volume to reach
    * **Fade:** Volume fading options
      * **Duration:** The volume fade duration in duration (if 0 the change is instantaneous)
      * **Curve:** The fade curve
@@ -112,8 +118,8 @@ A MIDI cue allow to send a MIDI message to the MIDI output device used by the ap
 
 **Options:**
 
- * **MIDI cue**
-   * **Message**: Set the message type to send and it's parameters
+ * **MIDI Settings**
+   * **MIDI Message**: Set type parameters of the message to send
 
 The following messages are supported:
 
@@ -135,21 +141,28 @@ The following messages are supported:
 
 This cue allow to execute a shell command, until the command runs the cue is `running` and can be stopped, doing so the command is terminated. When the command fail an error is shown.
 
-To see the command output, LiSP should be launched from a terminal, and the discard output option must be disabled.
+To see the command output, LiSP should be launched from a terminal, and `Discard command output` must be disabled.
 
 **Options:**
 
  * **Command Cue**
    * **Command:** the command line to be executed (as in a shell)
-   * **Discard output:** if enabled (the default) the command output is discarded
+   * **Discard output:** when enabled the command output is discarded
+   * **Ignore command errors:** when enabled errors are not reported
+   * **Kill instead of terminate:** when enable, on stop, the command is killed (abruptly interrupted by the OS)
 
 For examples of commands to control external programs, see [Example commands](Example commands).
 
 -------------------------------------
+
 ## Moving/copying cues in the Cart view
 
-You can move cues on the Cart View grid using `CTRL+Drag&Drop`  
-You can copy (duplicate) cues on the Cart View grid using `SHIFT+Drag&Drop`
+You can move cues:
+ * In the Cart-Layout pages, and between them, using `CTRL+Drag&Drop`
+ * In List-Layout by simple  `Drag&Drop`
+You can copy (duplicate) cues:
+ * In the Cart-Layout pages, and between them, using `SHIFT+Drag&Drop`
+ * In List-Layout using `CTRL+Drag&Drop`
 
 ## Selecting/Editing multiple cues
 

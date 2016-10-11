@@ -1,5 +1,3 @@
-**Version**: _0.4_
-
 ### Module purpose
 
 This module provide a simple utility to calculate a [Normalized](https://en.wikipedia.org/wiki/Audio_normalization)/[ReplayGain](https://en.wikipedia.org/wiki/ReplayGain) volume for media cues. The values are used as `Normalized Volume` for the [volume element](Media settings#volume), if a ReplayGain value is already stored in the media-file metadata (e.g ID3 tags) it will be used. **The original file is left untouched.**

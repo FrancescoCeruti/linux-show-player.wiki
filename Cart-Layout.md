@@ -7,11 +7,11 @@ The Cart Layout organize all the cues in grid like tabs/pages, cues are shown as
 If the cue provide a duration, the current cue time is shown at the bottom of the button.
 Optional visual settings can be enabled/disabled via the `Layout` menu:
 
- * `Countdown mode`, when active the current cue time is displayed as a countdown;
- * `Show seek bars`, when active a slider able to change the current playing position of media cues (for media cues);
- * `Show Db-meters`, when active, a db level indicator is shown (for media cues);
- * `Show volume`, when active a volume percentage slider is shown (for media cues);
- * `Accurate time`, when active the cue time is displayed including tens of seconds;
+ * `Countdown mode`, when active the current cue time is displayed as a countdown
+ * `Show seek-bars`, when active a slider able to change the current playing position of media cues (for media cues)
+ * `Show bB-meters`, when active, a db level indicator is shown (for media-cues)
+ * `Show volume`, when active a volume percentage slider is shown (for media-cues)
+ * `Show accurate time`, when active the cue time is displayed including tens of seconds
 
 #### Layout Commands
 
@@ -29,7 +29,7 @@ When `Right-Clicked` media cues will provide options to `start/stop/pause`.
 
 ##### Cues Editing
 The setting dialog for a cue can be opened in two ways: `Right-Click > Edit cue` or `SHIFT+Right-Click`.<br \>
-Cues can be selected/deselected for multi-editing with `Right-Click > Select` or `CTRL+Right-Click`.
+Cues can be selected/deselected for multi-editing with `Right-Click > Select` or `CTRL+Left-Click`.
 
 ##### Move and Copy Cues
 Cues can be copied or moved (into free spaces) inside a page or between different pages:
@@ -37,7 +37,7 @@ Cues can be copied or moved (into free spaces) inside a page or between differen
  * `Copy:` cues can be copied with `SHIFT+Drag&Drop`
 
 #### Layout Options
-In the application settings `File > Preferences` or `CTRL+P` various options are provided:
+In the application settings (`File > Preferences`) various options are provided:
 
 ![Cart Layout - Settings](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/cart_layout_settings.png)
 
