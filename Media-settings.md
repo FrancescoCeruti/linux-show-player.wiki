@@ -70,7 +70,7 @@ Speedup or slowdown the media, without affecting the pitch.
 
 ### Custom Element
 
-Allow to manually create a custom GStreamer bin using the framework syntax, more informations can be found on the [GStreamer wiki](https://gstreamer.freedesktop.org/documentation/)
+Allow to manually create a custom GStreamer bin using the framework syntax, some instruction and example can be found [here](https://github.com/FrancescoCeruti/linux-show-player/wiki/GStreamer-Custom-Element).
 
 ### Pitch
 
