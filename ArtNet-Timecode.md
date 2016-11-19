@@ -2,7 +2,7 @@
 
 The Plugin depends on [OLA - Open Lighting Architecure] (https://www.openlighting.org/). If OLA is not installed the Plugin will not work and is not shown in Lisp.
 
-### Module purpose
+### Plugin purpose
 
 This plugin sends ArtNet Timecode over a running OLA session. It can be used to trigger lighting cues on lighting desks or lighting software which supports ArtNet Timecode, such as Chamsys MagicQ or others. The goal is to sync your light with audio you play in LisP. It works similar to the Chamsys winamp Plugin, which only works under windows. Search for "Chamsys MagicQ winamp" on youtube to get more information on this topic.
 
