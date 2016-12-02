@@ -8,6 +8,7 @@ First make shure, that OLA is up and running. [http://localhost:9090](http://loc
 ### Timecode Preferences
 IMAGE HERE
 To enable and setup the plugin go to _File > Preferences > Timecode Settings_.
+
 * **Enable Plugin:** enables the plugin
 * **High Resolution Timecode:** enables sending every frames, if you need more exact timing
 * **Timecode Format:** choose between SMPTE, FILM and EBU. The format has to match the timecode used in your receiving software
