@@ -18,5 +18,5 @@ To enable and setup the plugin go to _File > Preferences > Timecode Settings_.
 IMAGE HERE
 
 For media cues you can decide if it sends timecode or not. This can be set in the _Cue-Settings > Timecode_ Tab.
-* **Enable ArtNet Timecode: ** enables sending timecode for this cue
-* **Replace HOURS by a static track number: ** if checked, the HOURS field in the timecode is replaced by a static number, which can be used to identify which track currently sends timecode to your lighting software. This can come if you work with multiple cuelists (cuelist 1 refers to track 1 and uses HOUR=1, cuelist 2 refers to track 2 and uses HOUR=2 and so on)  
+* **Enable ArtNet Timecode:** enables sending timecode for this cue
+* **Replace HOURS by a static track number:** if checked, the HOURS field in the timecode is replaced by a static number, which can be used to identify which track currently sends timecode to your lighting software. This can come if you work with multiple cuelists (cuelist 1 refers to track 1 and uses HOUR=1, cuelist 2 refers to track 2 and uses HOUR=2 and so on)  
