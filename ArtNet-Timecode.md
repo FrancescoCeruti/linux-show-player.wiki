@@ -4,7 +4,7 @@ This plugin can be used to send the timecode of your running audio files over Ar
 In order to work, this plugin needs [OLA](https://www.openlighting.org/ola/) installed and a running OLA session on your computer. 
 
 ### How to use
-First make shure, that OLA is up and running. [http://localhost:9090](http://localhost:9090) in your browser gives you the OLA interface.
+First make shure, that OLA is up and running. [http://localhost:9090](http://localhost:9090) gives you the OLA interface.
 
 ### Timecode Preferences
 IMAGE HERE
@@ -12,12 +12,13 @@ IMAGE HERE
 To enable and setup the plugin go to _File > Preferences > Timecode Settings_.
 
 * **Enable Plugin:** enables the plugin
-* **High Resolution Timecode:** enables sending every single frame, if you need more exact timing
+* **High Resolution Timecode:** enables sending every single frame, to get more exact timing
 * **Timecode Format:** choose between SMPTE, FILM and EBU. The format has to match the timecode used by the software, which receives the timecode.
 
 ### Timecode Cue Settings
 IMAGE HERE
 
 For media cues you can decide if it sends timecode or not. This can be set in the _Cue-Settings > Timecode_ Tab.
+
 * **Enable ArtNet Timecode:** enables sending timecode for this cue
 * **Replace HOURS by a static track number:** if checked, the HOURS field in the timecode is replaced by a static number, which can be used to identify which track currently sends timecode to your lighting software. If you work with multiple cuelists on your lighting desk you than can choose the following setup as example: cuelist 1 refers to track 1 and uses HOUR=1, cuelist 2 refers to track 2 and uses HOUR=2 and so on)
