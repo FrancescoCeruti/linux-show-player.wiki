@@ -7,6 +7,7 @@ First make shure, that OLA is up and running. [http://localhost:9090](http://loc
 
 ### Timecode Preferences
 IMAGE HERE
+
 To enable and setup the plugin go to _File > Preferences > Timecode Settings_.
 
 * **Enable Plugin:** enables the plugin
