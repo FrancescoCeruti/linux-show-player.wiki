@@ -1,3 +1,5 @@
+**Only in version 0.4.2 (currently in development)**
+
 ### Plugin Purpose
 This plugin can be used to send the timecode of your running audio files over ArtNet to trigger cues inside a lighting control software or lighting desk which support ArtNet Timecode such as "Chamsys MagicQ". This plugin works is meant as a alternative to the Chamsys Winamp plugin, which doesnt work under Linux. To get an general idea what is this all about, have a look here [Chamsys Winamp Control](https://www.youtube.com/watch?v=Wu1iPkdzMJk).
 
