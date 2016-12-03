@@ -7,7 +7,7 @@ In order to work, this plugin needs [OLA](https://www.openlighting.org/ola/) ins
 First make shure, that OLA is up and running. [http://localhost:9090](http://localhost:9090) gives you the OLA interface.
 
 ### Timecode Preferences
-IMAGE HERE
+![Timecode - Preferences](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/timecode_preferences.png)
 
 To enable and setup the plugin go to _File > Preferences > Timecode Settings_.
 
@@ -16,7 +16,7 @@ To enable and setup the plugin go to _File > Preferences > Timecode Settings_.
 * **Timecode Format:** choose between SMPTE, FILM and EBU. The format has to match the timecode used by the software, which receives the timecode.
 
 ### Timecode Cue Settings
-IMAGE HERE
+![Timecode - Cue Settings](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/timecode_cue_settings.png)
 
 For media cues you can decide if it sends timecode or not. This can be set in the _Cue-Settings > Timecode_ Tab.
 
