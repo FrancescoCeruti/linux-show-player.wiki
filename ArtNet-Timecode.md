@@ -28,6 +28,7 @@ For media cues you can decide if it sends timecode or not. This can be set in th
 ### Build and install OLA
 #### modified PKGBUILD for Archlinux
 
+`
 pkgname=ola-git
 pkgver=0.10.3
 pkgrel=1
@@ -60,3 +61,4 @@ build() {
 package() {
 	make -C "${srcdir}/${_gitname}" DESTDIR="${pkgdir}" install
 }
+`
