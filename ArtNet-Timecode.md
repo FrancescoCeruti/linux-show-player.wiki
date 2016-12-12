@@ -3,7 +3,7 @@
 ### Plugin Purpose
 This plugin can be used to send the timecode of your running audio files over ArtNet to trigger cues inside a lighting control software or lighting desk which support ArtNet Timecode such as "Chamsys MagicQ". This plugin works is meant as a alternative to the Chamsys Winamp plugin, which doesnt work under Linux. To get an general idea what is this all about, have a look here [Chamsys Winamp Control](https://www.youtube.com/watch?v=Wu1iPkdzMJk).
 
-In order to work, this plugin needs [OLA](https://www.openlighting.org/ola/) installed and a running OLA session on your computer. OLA needs to be build with python3 support. Most of the distros still doesnt support it. At the end of the page, you find a modified PKGBUILD for Archlinux.
+In order to work, this plugin needs [OLA](https://www.openlighting.org/ola/) installed and a running OLA session on your computer. OLA needs to be build with python3 support. Most of the distros still doesnt support it. At the end of the page you find a modified PKGBUILD for Archlinux.
 
 ### How to use
 First make shure, that OLA is up and running. [http://localhost:9090](http://localhost:9090) gives you the OLA interface.
