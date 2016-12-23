@@ -3,7 +3,7 @@
 Cues are the main component of every show/session.
 There are multiple types of cues able to perform different tasks, those can be subdivided in two main categories, _playback cues_, and _action cues_, the first ones are usually related to some media file or stream, the second ones are usually used to accomplish more complex interaction (e.g. start multiple cues at one), fading other cues parameters or interact with external devices or application using standard protocols.
 
-A cue can be _started_ to perform its task, _stopped_ or _paused_ to interrupt the task, when possible.
+A cue can be _started_ to perform its task, _stopped_ or _paused_ to interrupt the task, when possible. It can also be _interrupted_ in which case the cue's triggers will not be executed, and the globally defined `Interrupt fadeout` will be applied.
 
 Cues can have a duration, when started those cues stay in a running state, in this state a cue can be stopped or paused and restarted, when allowed.
 Cues without a duration (or with a 0 duration) execute their task instantaneously.
@@ -82,6 +82,8 @@ _In the list double-click values to edit them_
 ### Stop All Cue
 
 This cue simply stop all the running cues, alternately can be configured to pause (when the pause is not supported cues are stopped).
+
+When configured to _interrupt_, cue triggers will not be executed, and the globally defined `Interrupt fadeout` will be applied to running cues.
 
 -------------------------------------
 
