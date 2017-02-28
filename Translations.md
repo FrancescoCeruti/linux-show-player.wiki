@@ -62,7 +62,7 @@ The generated .ts file can be opened using Qt Linguistic. The official guide can
 
 ### Update the translation files
 
-To update the translations file run again `./i18n_update.py <locale-code(s)>`, to remove old and obsolete entries run `./i18n_update.py -n <locale-code(s)>`, **my recommendation is to cleanup those only after you finish to update all the entries.**
+To update the translations file run again `./i18n_update.py <locale-code(s)>`, to remove old and obsolete entries run `./i18n_update.py -n <locale-code(s)>`.
 
 ### Including the files in LiSP
 

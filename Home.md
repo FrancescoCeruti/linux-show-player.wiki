@@ -26,6 +26,7 @@ _Note: Currently supports only the GNU/Linux platform._
 
 ## Documentation
 
-Browse the documentation by following the links in the sidebar (Table of Contents and Pages). This wiki (usually) refers to last released version. An _offline_ version is provided on the releases page, you will find one for version.
+Here you find some more "technical" documentation. For user documentation check
+on the release downloads.
 
 You can help [improving the documentation](https://github.com/FrancescoCeruti/linux-show-player/issues/15).
