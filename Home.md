@@ -27,6 +27,6 @@ _Note: Currently supports only the GNU/Linux platform._
 ## Documentation
 
 Here you find some more "technical" documentation. For user documentation check
-on the release downloads.
+on the release downloads or [view online](http://linux-show-player-users.readthedocs.io/en/latest/index.html).
 
 You can help [improving the documentation](https://github.com/FrancescoCeruti/linux-show-player/issues/15).
