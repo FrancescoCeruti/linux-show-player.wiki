@@ -66,7 +66,7 @@ Download the archive from the release page on GitHub.
 * ola
 </pre>
 
-#####Install LiSP
+##### Install LiSP
 
     # pip(3) install --pre <archive-name>
 
@@ -79,4 +79,4 @@ or
     # git clone https://github.com/FrancescoCeruti/linux-show-player
     # pip install --pre linux-show-player/
 
-to install the latest development version from git **(May be unstable and/or contains unfinished features)**.
+to install the latest version from git **(May be unstable)**.
