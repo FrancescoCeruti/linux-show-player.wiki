@@ -10,7 +10,9 @@ There is an AUR package, [here](https://aur.archlinux.org/packages/linux-show-pl
 
 ##### Debian
 
-Starting Debian 10 you should be able to install the package directly from apt `# apt-get install linux-show-player`.
+Starting Debian 10 you should be able to install the package directly from apt:
+
+    # apt-get install linux-show-player
 
 ### Manual Installation
 
