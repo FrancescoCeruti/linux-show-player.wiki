@@ -2,16 +2,11 @@
 
 ##### AppImage
 
-You can download an [AppImage]() bundle of LiSP from the release page, once downloaded make the file executable. Now you should be able to run LiSP.
-
-Tested on the following systems:
- * Debian 8
- * Ubuntu 16.04
- * Fedora 24
+You can download an AppImage bundle from the release page, once downloaded make the file executable. Now you should be able to run LiSP, you can find more details in the release notes.
 
 ##### ArchLinux
 
-There is an AUR package, search for _linux-show-player_.
+There is an AUR package, [here](https://aur.archlinux.org/packages/linux-show-player)
 
 ### Manual Installation
 
@@ -35,7 +30,7 @@ Download the archive from the release page on GitHub.
 
 *Build:*
 <pre>
-* build-essentials
+* build-essential
 * python3-dev
 * libffi-dev
 * libportmidi-dev
