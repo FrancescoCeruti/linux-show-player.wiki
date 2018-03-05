@@ -60,6 +60,9 @@ Download the archive from the release page on GitHub.
 * gstreamer1.0-plugins-good
 * gstreamer1.0-plugins-ugly
 * gstreamer1.0-libav
+* gir1.2-gstreamer-1.0
+* gir1.2-gst-plugins-base-1.0
+* gir1.2-gst-plugins-bad-1.0
 * python3-cffi
 * libportmidi0
 * asound2
