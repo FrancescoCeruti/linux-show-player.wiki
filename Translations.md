@@ -1,34 +1,31 @@
-**Linux Show Player provide internationalization (i18n) support, the "official" translation way is to use [transifex](https://www.transifex.com/).**
+**Linux Show Player provide internationalization (i18n) support, the "official" translation way is to use [crowdin](https://crowdin.com).**
 
-Informations about translations and translators can be found on the project [homepage](https://www.transifex.com/linux-show-player/linux-show-player)
+Details about translations and translators can be found on the project [homepage](https://crowdin.com/project/linux-show-player)
 
-If you want to add your language here you will find some guideline and a simple how-to. If you find errors/inaccuracy in the translations, or in the english version, please report them on [GitHub](https://github.com/FrancescoCeruti/linux-show-player/issues).
+If you want to add your language here you will find some guideline and a simple how-to.
 
-## Introduction
+## Guidelines
 
-New translation will be included only in a new release, depending on the development state I may decide to create a release for new translations.
+ - Currently new translations can only be included via a new release, depending on the development state I may decide to create a release for new (completed) translations.
+ - On crowdin multiple version can be translate, only the more relevant branch will be included, this should
+help speed up the translation process.
+ - If you have some doubt/question ask on the [gitter chat](https://gitter.im/linux-show-player/linux-show-player) or [this issue](https://github.com/FrancescoCeruti/linux-show-player/issues/38)
+ - I will not wait forever for translations, if possible I'll try to contact the translators
+ - Only languages with enough translated strings will be included
 
-Before starting:
- 1. Check the version you want to translate (supported only from the version 0.4.1)
- 2. If you have some doubt/question ask [here](https://github.com/FrancescoCeruti/linux-show-player/issues/38)
+## How To Translate (Crowdin)
 
-Only the last version can be translated on transifex, if a new version is ready to be translated (string freeze) the transifex files will be updated and it will no longer possible to translate previous version (see [manual translations](#how-to-translate-manually)), additionally an update will be published on the issue linked above.
+1. Login/Register to crowdin, it's possible to use various authentication methods (Github, Google, ...)
+2. Go on the Linux Show Player [homepage :house:](https://crowdin.com/project/linux-show-player)
+3. Choose your language. If your language is missing, make a request for it :+1: 
+4. Start translating, right now there're no access limitation, this might change
+5. Crowding will manage the rest for you
 
-I will not wait forever for translations, if possible I'll try to contact the translators.
-
-## How To Translate (Transifex)
-
-Take a look at their [documentation](http://docs.transifex.com/getting-started/translators/)
-
-### Guidelines
-
- 1. Try to avoid the nation in the locale, for example use only `it` instead of `it_IT`
+#### You can take a look at their [documentation :book:](https://support.crowdin.com/)
 
 ## How To Translate (Manually)
 
-If you cannot (or don't want) to use transifex follow this instructions.
-
-Notice that, when added to LiSP repository, those translation will be pushed into transifex.
+If you cannot (or don't want) to use the method above follow this instructions.
 
 ### Requirements
 
@@ -41,20 +38,20 @@ All the tools should be provided by your distro:
   * Debian/Ubuntu: `qttools-dev-tools`
 
 Now you need a copy of the Linux Show Player source code:
-* _For an existing version_: download the source code from the release page, **only 0.4.1 and later**
-* _Developing version (git version)_: download from the main repository page
+* _For an existing version_: download the source code from the release page
+* _Git version_: download the source from the main repository page or clone it
 * _Preferred way_: if you know how, create a fork on github, so that you can send pull-requests
 
 ### Generate empty translation (.ts files)
 
-To create a new file for LiSP you need to run the following command when in the source code top folder:
+To create a new file for LiSP you need to run the following command when in the source code root-folder:
 `./i18n_update.py <locale-code(s)>`
 where <locale-code(s)> should be replaced by the target language locale, for example `it` for Italian, `fr` for French, etc...
 
 Here a list of where you will find the .ts files:
-* `lisp/i18n/` main program translation
-* `lisp/modules/<module>/i18n/` modules translations
-* `lisp/plugin/<plugin>/i18n/` plugins translations
+* `lisp/i18n/` main program translation and plugins
+* `lisp/plugins/<plugin>/i18n/` possible location for custom plugins translations
+* **`(until 0.5)`** `lisp/modules/<module>/i18n/` modules translations
 
 ### Edit the translation file
 
@@ -78,12 +75,11 @@ To find the installation directory, run this command `python3 -c "import site; p
 
 Copy the .qm files in the "same" location of the .ts files in the source code:
  * `lisp/i18n/`
- * `lisp/modules/<module>/i18n/`
- * `lisp/plugin/<plugin>/i18n/`
+ * **`(until 0.5)`** `lisp/modules/<module>/i18n/`
+ * `lisp/plugins/<plugin>/i18n/`
 
 ## Suggestions and references
 
 If you have suggestions let me know, any possible improvement is appreciated.
 
  * The official guide on Qt translations can be found [here](http://doc.qt.io/qt-5/qtlinguist-index.html).
- * The official Transifex guide can be found [here](http://docs.transifex.com/).
