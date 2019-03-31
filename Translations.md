@@ -6,12 +6,11 @@ If you want to add your language here you will find some guideline and a simple 
 
 ## Guidelines
 
- - Currently new translations can only be included via a new release, depending on the development state I may decide to create a release for new (completed) translations.
- - On crowdin multiple version can be translate, only the more relevant branch will be included, this should
-help speed up the translation process.
+ - Currently new translations can only be included via a new release, depending on the development state I may decide to create a release for new (completed) translations
+ - On crowdin multiple versions can be translated, only the more relevant branches will be included
  - If you have some doubt/question ask on the [gitter chat](https://gitter.im/linux-show-player/linux-show-player) or [this issue](https://github.com/FrancescoCeruti/linux-show-player/issues/38)
  - I will not wait forever for translations, if possible I'll try to contact the translators
- - Only languages with enough translated strings will be included
+ - Only languages with enough translated strings will be included.
 
 ## How To Translate (Crowdin)
 
