@@ -1,32 +1,10 @@
-![Linux Show Player - Logo](https://raw.githubusercontent.com/wiki/FrancescoCeruti/linux-show-player/media/site_logo.png)
+<p align="center">
+    <img src="https://github.com/FrancescoCeruti/linux-show-player/blob/develop/dist/linuxshowplayer.png?raw=true" alt="Logo" width="100" height=100>
+</p>
+<h1 align="center">&nbsp; Linux Show Player</h1>
 
+Linux Show Player, LiSP for short, is a free cue player, mainly intended for sound-playback in stage productions, the goal is to provide a complete playback software for musical plays, theater shows and similar.
 
-## Introduction
+_Note: Currently, only GNU/Linux systems are supported._
 
-Linux Show Player (or LiSP for short) is a free cue player designed for sound-playback in stage production. The goal of the project is to provide a complete playback software for musical plays, theater shows and similar.
-
-_Note: Currently supports only the GNU/Linux platform._
-
-## Features
-
-   * Cart (Buttons matrix) layout suited for touchscreens
-   * List layout suited for keyboards
-   * Pre/Post wait
-   * Undo/Redo changes
-   * Multiple concurrent cue playback
-   * Realtime sound effects: equalization, pitch shift, speed control, compression, ...
-   * Peak and ReplayGain normalization
-   * Remote control over network, between two or more sessions
-   * MIDI support for cue triggering
-   * MIDI cues (send MIDI messages)
-   * Large media-format support thanks to Gstreamer
-   * Multi-language support (see [transifex](https://www.transifex.com/linux-show-player/linux-show-player/) for a list of supported languages) 
-
-**[Website](http://linux-show-player.sourceforge.net/) - [Screenshots](http://linux-show-player.sourceforge.net/screenshots/) - [Downloads](https://github.com/FrancescoCeruti/linux-show-player/releases/) - [Issues](https://github.com/FrancescoCeruti/linux-show-player/issues)**
-
-## Documentation
-
-Here you find some more "technical" documentation. For user documentation check
-on the release downloads or [view online](http://linux-show-player-users.readthedocs.io/en/latest/index.html).
-
-You can help [improving the documentation](https://github.com/FrancescoCeruti/linux-show-player/issues/15).
+**[:globe_with_meridians: Website](https://www.linux-show-player.org/) - [:book: User documentation](http://linux-show-player-users.readthedocs.io/en/latest/index.html) - [:lady_beetle: Issues](https://github.com/FrancescoCeruti/linux-show-player/issues) - [:question: Discuss](https://github.com/FrancescoCeruti/linux-show-player/discussions) - [:speech_balloon: Chat](https://gitter.im/linux-show-player/linux-show-player)**
